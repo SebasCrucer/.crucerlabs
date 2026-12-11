@@ -2,14 +2,17 @@
   "$schema": "https://crucerlabs.com/schema/v1.json",
   "kind": "member",
   "name": "Diego Cruz",
-  "role": "Desarrollador · LLMs, apps y datos",
-  "tagline": "Agentes con LLM, apps y herramientas de datos. Dos primeros lugares en Platanus Hack 26, con Ikarus y Nodomics.",
+  "role": "Desarrollador de software · Científico de datos",
+  "tagline": "Llevo sistemas de la idea a producción: agentes con LLM, apps y herramientas de datos. Dos primeros lugares en Platanus Hack 26, con Ikarus y Nodomics.",
   "order": 1,
   "links": [
-    { "label": "GitHub ↗", "url": "https://github.com/SebasCrucer" }
+    { "label": "GitHub ↗", "url": "https://github.com/SebasCrucer" },
+    { "label": "LinkedIn ↗", "url": "https://www.linkedin.com/in/sebascrucer" }
   ],
   "facts": [
-    { "label": "base", "value": "Querétaro" }
+    { "label": "base", "value": "Querétaro, México" },
+    { "label": "estudia", "value": "Ciencia y Analítica de Datos · UAQ" },
+    { "label": "idiomas", "value": "español · inglés B2" }
   ],
   "blocks": [
     {
@@ -17,23 +20,38 @@
       "kicker": "01 // sobre mí",
       "title": "Qué hago",
       "body": [
-        "Hago software de punta a punta: agentes y herramientas con LLM, apps web y móviles, y herramientas para trabajar con datos.",
-        "Con el equipo de crucerlabs hice Ikarus, un gateway MCP donde la prompt injection indirecta no se puede ejecutar, y Nodomics, un editor de análisis de datos por nodos que arma un agente contigo. También QroNova: el mapa y la API abierta de las rutas de transporte de Querétaro."
+        "Diseño, construyo y despliego sistemas de principio a fin, y tomo las decisiones de fondo: arquitectura, stack e infraestructura. Llevo 3 años haciéndolo, sobre todo con pipelines y agentes de LLM, integraciones por API y mensajería como WhatsApp.",
+        "Me gusta partir de un problema poco definido y resolverlo desde la raíz, eliminando la causa en lugar de rodearla. Y trabajar en equipo: investigar y experimentar con los demás hasta sacar los bugs más difíciles."
       ]
     },
     {
       "type": "stats",
       "items": [
+        { "value": "3", "label": "años construyendo software" },
+        { "value": "~2,000", "label": "usuarios en 6 países con Saquen Plan" },
         { "value": "2", "label": "primeros lugares en Platanus Hack 26" },
-        { "value": "2º", "label": "lugar y finalista internacional en NASA Space Apps 2023" },
-        { "value": "1", "label": "artículo sobre LiDAR" }
+        { "value": "2º", "label": "lugar y finalista internacional en NASA Space Apps 2023" }
       ]
     },
     {
       "type": "timeline",
       "span": "half",
-      "kicker": "02 // concursos",
-      "title": "Trayectoria",
+      "kicker": "02 // trayectoria",
+      "title": "Proyectos y equipos",
+      "items": [
+        { "time": "feb 2023", "title": "Saquen Plan", "body": "App para coordinar eventos grupales: elige el mejor horario a partir de la disponibilidad que vota cada invitado. Tras un video viral, ~2,000 usuarios y ~800 eventos." },
+        { "time": "jul 2023", "title": "GPT Cooper", "body": "Plataforma para crear y monetizar agentes con LLM, con WhatsApp y pagos. Se usó como apoyo en un diplomado de Otorrinolaringología de la UNAM." },
+        { "time": "jul 2024", "title": "Deraby", "body": "Broker que reparte payloads con sentencias lógicas y operaciones de conjuntos. Participé en llevar la resolución de conjuntos de 0.4 s a un ciclo de CPU, en Rust." },
+        { "time": "may 2025", "title": "Tech lead en Crucerlabs", "body": "En un equipo de 4, una plataforma de agentes de ventas con LLM conectados a CRMs. Hice el módulo de agentes, el esquema de datos y el canal de WhatsApp." },
+        { "time": "oct 2025", "title": "Líder de proyecto en Terraquea", "body": "Un equipo de 4 clasificando especies de árboles con LiDAR: alcance, etapas, precios y seguimiento con el cliente." },
+        { "time": "ene 2026", "title": "Visazoo", "body": "Lidero a 6 personas en la plataforma de gestión de una clínica veterinaria de la UAQ." }
+      ]
+    },
+    {
+      "type": "timeline",
+      "span": "half",
+      "kicker": "03 // concursos",
+      "title": "Hackatones",
       "items": [
         { "time": "oct 2023", "title": "NASA Space Apps", "body": "2º lugar y finalista internacional con TARS, un agente de viajes interplanetarios por WhatsApp." },
         { "time": "jun 2026", "title": "Platanus Hack 26 · CDMX", "body": "1er lugar en AI Security con Ikarus." },
@@ -42,15 +60,14 @@
     },
     {
       "type": "list",
-      "span": "half",
-      "kicker": "03 // stack",
+      "kicker": "04 // stack",
       "title": "Con qué trabajo",
       "items": [
-        { "title": "TypeScript y React", "body": "Ikarus, Nodomics, Celda." },
-        { "title": "Python", "body": "Celda, truffulidar, QroNova." },
-        { "title": "PostgreSQL y Supabase", "body": "Ikarus, Nodomics, QroNova." },
-        { "title": "MCP y LLMs", "body": "Ikarus, TARS, el nodo de Structured Outputs para n8n." },
-        { "title": "Flutter, Kotlin y Swift", "body": "Wander." }
+        { "title": "Lenguajes", "body": "TypeScript, JavaScript, Python, Go, Rust, C#, SQL." },
+        { "title": "Frameworks", "body": "Node.js, Express, React, Next.js, Vue.js, GraphQL, gRPC, Prisma." },
+        { "title": "LLM", "body": "LangChain, OpenAI API, Langfuse, MCP." },
+        { "title": "Bases de datos", "body": "PostgreSQL, MongoDB, Redis, Supabase." },
+        { "title": "Infraestructura", "body": "Docker, Dokploy, Coolify, Nginx, GitHub Actions, Grafana, OpenTelemetry, Prometheus, S3." }
       ]
     }
   ]
