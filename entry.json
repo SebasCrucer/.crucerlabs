@@ -1,7 +1,7 @@
 {
   "$schema": "https://crucerlabs.com/schema/v1.json",
   "kind": "member",
-  "name": "Diego Cruz",
+  "name": "Diego Sebastian",
   "role": "Desarrollador de software · Científico de datos",
   "tagline": "Llevo sistemas de la idea a producción: agentes con LLM, apps y herramientas de datos. Dos primeros lugares en Platanus Hack 26, con Ikarus y Nodomics.",
   "order": 1,
