@@ -1,0 +1,57 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "kind": "member",
+  "name": "Diego Cruz",
+  "role": "Desarrollador · LLMs, apps y datos",
+  "tagline": "Agentes con LLM, apps y herramientas de datos. Dos primeros lugares en Platanus Hack 26, con Ikarus y Nodomics.",
+  "order": 1,
+  "links": [
+    { "label": "GitHub ↗", "url": "https://github.com/SebasCrucer" }
+  ],
+  "facts": [
+    { "label": "base", "value": "Querétaro" }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // sobre mí",
+      "title": "Qué hago",
+      "body": [
+        "Hago software de punta a punta: agentes y herramientas con LLM, apps web y móviles, y herramientas para trabajar con datos.",
+        "Con el equipo de crucerlabs hice Ikarus, un gateway MCP donde la prompt injection indirecta no se puede ejecutar, y Nodomics, un editor de análisis de datos por nodos que arma un agente contigo. También QroNova: el mapa y la API abierta de las rutas de transporte de Querétaro."
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        { "value": "2", "label": "primeros lugares en Platanus Hack 26" },
+        { "value": "2º", "label": "lugar y finalista internacional en NASA Space Apps 2023" },
+        { "value": "1", "label": "artículo sobre LiDAR" }
+      ]
+    },
+    {
+      "type": "timeline",
+      "span": "half",
+      "kicker": "02 // concursos",
+      "title": "Trayectoria",
+      "items": [
+        { "time": "oct 2023", "title": "NASA Space Apps", "body": "2º lugar y finalista internacional con TARS, un agente de viajes interplanetarios por WhatsApp." },
+        { "time": "jun 2026", "title": "Platanus Hack 26 · CDMX", "body": "1er lugar en AI Security con Ikarus." },
+        { "time": "nov 2026", "title": "Platanus Hack 26 · Santiago", "body": "1er lugar en Multiplayer con Nodomics, en la final del LATAM Tour." }
+      ]
+    },
+    {
+      "type": "list",
+      "span": "half",
+      "kicker": "03 // stack",
+      "title": "Con qué trabajo",
+      "items": [
+        { "title": "TypeScript y React", "body": "Ikarus, Nodomics, Celda." },
+        { "title": "Python", "body": "Celda, truffulidar, QroNova." },
+        { "title": "PostgreSQL y Supabase", "body": "Ikarus, Nodomics, QroNova." },
+        { "title": "MCP y LLMs", "body": "Ikarus, TARS, el nodo de Structured Outputs para n8n." },
+        { "title": "Flutter, Kotlin y Swift", "body": "Wander." }
+      ]
+    }
+  ]
+}
