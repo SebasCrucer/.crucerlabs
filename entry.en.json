@@ -1,0 +1,154 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v2/profile.json",
+  "inLanguage": "en",
+  "name": "Diego Sebastian",
+  "description": "I take systems from idea to production: LLM agents, apps and data tools. Two first places at Platanus Hack 26, with Ikarus and Nodomics.",
+  "badges": [
+    "Software developer · Data scientist"
+  ],
+  "order": 1,
+  "links": [
+    {
+      "label": "GitHub ↗",
+      "url": "https://github.com/SebasCrucer"
+    },
+    {
+      "label": "LinkedIn ↗",
+      "url": "https://www.linkedin.com/in/sebascrucer"
+    }
+  ],
+  "facts": [
+    {
+      "label": "based in",
+      "value": "Querétaro, Mexico"
+    },
+    {
+      "label": "studies",
+      "value": "Data Science and Analytics · UAQ"
+    },
+    {
+      "label": "languages",
+      "value": "Spanish · English B2"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // about me",
+      "title": "What I do",
+      "body": [
+        "I design, build and deploy systems end to end, and I make the underlying decisions: architecture, stack and infrastructure. I've been doing it for 3 years, mostly with LLM pipelines and agents, API integrations and messaging like WhatsApp.",
+        "I like starting from a loosely defined problem and solving it at the root, removing the cause instead of working around it. And working as a team: researching and experimenting with others until the hardest bugs are out."
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "3",
+          "label": "years building software"
+        },
+        {
+          "value": "~2,000",
+          "label": "users in 6 countries with Saquen Plan"
+        },
+        {
+          "value": "2",
+          "label": "first places at Platanus Hack 26"
+        },
+        {
+          "value": "2nd",
+          "label": "place and international finalist at NASA Space Apps 2023"
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "span": "half",
+      "kicker": "02 // path",
+      "title": "Projects and teams",
+      "items": [
+        {
+          "time": "Feb 2023",
+          "title": "Saquen Plan",
+          "body": "An app to coordinate group events: it picks the best time from the availability each guest votes for. After a viral video, ~2,000 users and ~800 events."
+        },
+        {
+          "time": "Jul 2023",
+          "title": "GPT Cooper",
+          "body": "A platform to create and monetize LLM agents, with WhatsApp and payments. It was used as support in a UNAM Otolaryngology certificate program."
+        },
+        {
+          "time": "Jul 2024",
+          "title": "Deraby",
+          "body": "A broker that routes payloads with logical statements and set operations. I helped bring set resolution from 0.4 s down to one CPU cycle, in Rust."
+        },
+        {
+          "time": "May 2025",
+          "title": "Tech lead at Crucerlabs",
+          "body": "On a team of 4, a platform of LLM sales agents connected to CRMs. I built the agents module, the data schema and the WhatsApp channel."
+        },
+        {
+          "time": "Oct 2025",
+          "title": "Project lead at Terraquea",
+          "body": "A team of 4 classifying tree species with LiDAR: scope, stages, pricing and follow-up with the client."
+        },
+        {
+          "time": "Jan 2026",
+          "title": "Visazoo",
+          "body": "I lead 6 people on the management platform for a UAQ veterinary clinic."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "span": "half",
+      "kicker": "03 // competitions",
+      "title": "Hackathons",
+      "items": [
+        {
+          "time": "Oct 2023",
+          "title": "NASA Space Apps",
+          "body": "2nd place and international finalist with TARS, an interplanetary travel agent on WhatsApp."
+        },
+        {
+          "time": "Jun 2026",
+          "title": "Platanus Hack 26 · CDMX",
+          "body": "1st place in AI Security with Ikarus."
+        },
+        {
+          "time": "Nov 2026",
+          "title": "Platanus Hack 26 · Santiago",
+          "body": "1st place in Multiplayer with Nodomics, at the LATAM Tour final."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "04 // stack",
+      "title": "What I work with",
+      "items": [
+        {
+          "title": "Languages",
+          "body": "TypeScript, JavaScript, Python, Go, Rust, C#, SQL."
+        },
+        {
+          "title": "Frameworks",
+          "body": "Node.js, Express, React, Next.js, Vue.js, GraphQL, gRPC, Prisma."
+        },
+        {
+          "title": "LLM",
+          "body": "LangChain, OpenAI API, Langfuse, MCP."
+        },
+        {
+          "title": "Databases",
+          "body": "PostgreSQL, MongoDB, Redis, Supabase."
+        },
+        {
+          "title": "Infrastructure",
+          "body": "Docker, Dokploy, Coolify, Nginx, GitHub Actions, Grafana, OpenTelemetry, Prometheus, S3."
+        }
+      ]
+    }
+  ]
+}
